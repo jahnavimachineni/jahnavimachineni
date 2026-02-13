@@ -47,7 +47,9 @@ I enjoy transforming raw data into meaningful insights and building clean, respo
 ### 🛠 Tools
 - Google Colab  
 - Git & GitHub  
-- VS Code  
+- VS Code
+- Power BI / Tableau
+- Jira 
 
 ---
 
